@@ -60,5 +60,13 @@
                 "model-output/ISI-Respiro/2026-12-02-ISI-Respiro.csv"
             ]
         }
+    ],
+    "DHauser": [
+        {
+            "model": "FluChronos",
+            "changes": [
+                "model-output/DHauser-FluChronos/2026-12-02-DHauser-FluChronos.csv"
+            ]
+        }
     ]
 }
