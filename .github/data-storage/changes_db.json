@@ -130,5 +130,13 @@
                 "model-output/safinea-PRFM/2026-12-02-safinea-PRFM.csv"
             ]
         }
+    ],
+    "UMass": [
+        {
+            "model": "axial_r2",
+            "changes": [
+                "model-output/UMass-axial_r2/2026-12-02-UMass-axial_r2.csv"
+            ]
+        }
     ]
 }
