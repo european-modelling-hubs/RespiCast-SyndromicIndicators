@@ -3,7 +3,15 @@
         {
             "model": "triad",
             "changes": [
-                "model-output/fluxengine-triad/2026-11-25-fluxengine-triad.csv"
+                "model-output/fluxengine-triad/2026-12-02-fluxengine-triad.csv"
+            ]
+        }
+    ],
+    "AbelAI": [
+        {
+            "model": "Simons297M",
+            "changes": [
+                "model-output/AbelAI-Simons297M/2026-12-02-AbelAI-Simons297M.csv"
             ]
         }
     ],
@@ -11,21 +19,7 @@
         {
             "model": "Chronos2",
             "changes": [
-                "model-output/pedro-Chronos2/2026-11-25-pedro-Chronos2.csv"
-            ]
-        }
-    ],
-    "ItaLuxColab": [
-        {
-            "model": "EpiEKF",
-            "changes": [
-                "model-output/ItaLuxColab-EpiEKF/2026-11-25-ItaLuxColab-EpiEKF.csv"
-            ]
-        },
-        {
-            "model": "EpiNetEKF",
-            "changes": [
-                "model-output/ItaLuxColab-EpiNetEKF/2026-11-25-ItaLuxColab-EpiNetEKF.csv"
+                "model-output/pedro-Chronos2/2026-12-02-pedro-Chronos2.csv"
             ]
         }
     ],
@@ -33,29 +27,7 @@
         {
             "model": "EDM",
             "changes": [
-                "model-output/IceLab-EDM/2026-11-25-IceLab-EDM.csv"
-            ]
-        }
-    ],
-    "ECDC": [
-        {
-            "model": "SARIMA",
-            "changes": [
-                "model-output/ECDC-SARIMA/2026-11-25-ECDC-SARIMA.csv"
-            ]
-        },
-        {
-            "model": "soca_simplex",
-            "changes": [
-                "model-output/ECDC-soca_simplex/2026-11-25-ECDC-soca_simplex.csv"
-            ]
-        }
-    ],
-    "DHauser": [
-        {
-            "model": "FluChronos",
-            "changes": [
-                "model-output/DHauser-FluChronos/2026-11-25-DHauser-FluChronos.csv"
+                "model-output/IceLab-EDM/2026-12-02-IceLab-EDM.csv"
             ]
         }
     ],
@@ -63,7 +35,21 @@
         {
             "model": "ci_proto",
             "changes": [
-                "model-output/CI-ci_proto/2026-11-25-CI-ci_proto.csv"
+                "model-output/CI-ci_proto/2026-12-02-CI-ci_proto.csv"
+            ]
+        }
+    ],
+    "ItaLuxColab": [
+        {
+            "model": "EpiEKF",
+            "changes": [
+                "model-output/ItaLuxColab-EpiEKF/2026-12-02-ItaLuxColab-EpiEKF.csv"
+            ]
+        },
+        {
+            "model": "EpiNetEKF",
+            "changes": [
+                "model-output/ItaLuxColab-EpiNetEKF/2026-12-02-ItaLuxColab-EpiNetEKF.csv"
             ]
         }
     ],
@@ -71,15 +57,35 @@
         {
             "model": "Respiro",
             "changes": [
-                "model-output/ISI-Respiro/2026-11-25-ISI-Respiro.csv"
+                "model-output/ISI-Respiro/2026-12-02-ISI-Respiro.csv"
+            ]
+        },
+        {
+            "model": "TriFM",
+            "changes": [
+                "model-output/ISI-TriFM/2026-12-02-ISI-TriFM.csv"
             ]
         }
     ],
-    "safinea": [
+    "DHauser": [
         {
-            "model": "PRFM",
+            "model": "FluChronos",
             "changes": [
-                "model-output/safinea-PRFM/2026-11-25-safinea-PRFM.csv"
+                "model-output/DHauser-FluChronos/2026-12-02-DHauser-FluChronos.csv"
+            ]
+        }
+    ],
+    "ECDC": [
+        {
+            "model": "SARIMA",
+            "changes": [
+                "model-output/ECDC-SARIMA/2026-12-02-ECDC-SARIMA.csv"
+            ]
+        },
+        {
+            "model": "soca_simplex",
+            "changes": [
+                "model-output/ECDC-soca_simplex/2026-12-02-ECDC-soca_simplex.csv"
             ]
         }
     ],
@@ -87,7 +93,7 @@
         {
             "model": "KFdlm",
             "changes": [
-                "model-output/RIVM-KFdlm/2026-11-25-RIVM-KFdlm.csv"
+                "model-output/RIVM-KFdlm/2026-12-02-RIVM-KFdlm.csv"
             ]
         }
     ]
