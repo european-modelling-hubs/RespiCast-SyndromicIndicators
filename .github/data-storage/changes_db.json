@@ -71,6 +71,18 @@
             "changes": [
                 "model-output/ISI-GLEAM/2026-12-02-ISI-GLEAM.csv"
             ]
+        },
+        {
+            "model": "LightGBM",
+            "changes": [
+                "model-output/ISI-LightGBM/2026-12-02-ISI-LightGBM.csv"
+            ]
+        },
+        {
+            "model": "RespiVAR",
+            "changes": [
+                "model-output/ISI-RespiVAR/2026-12-02-ISI-RespiVAR.csv"
+            ]
         }
     ],
     "DHauser": [
