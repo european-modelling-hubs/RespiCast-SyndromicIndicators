@@ -1,5 +1,6 @@
 {
     "changes": [
+        "model-metadata/ISI-TriFM.yml",
         "model-metadata/pedro-Chronos2.yml"
     ]
 }
