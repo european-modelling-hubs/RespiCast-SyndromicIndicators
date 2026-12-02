@@ -65,6 +65,12 @@
             "changes": [
                 "model-output/ISI-TriFM/2026-12-02-ISI-TriFM.csv"
             ]
+        },
+        {
+            "model": "GLEAM",
+            "changes": [
+                "model-output/ISI-GLEAM/2026-12-02-ISI-GLEAM.csv"
+            ]
         }
     ],
     "DHauser": [
