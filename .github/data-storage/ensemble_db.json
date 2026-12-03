@@ -1,1 +1,10 @@
-{}
+{
+    "respicast": [
+        {
+            "model": "quantileBaseline",
+            "changes": [
+                "model-output/respicast-quantileBaseline/2026-12-02-respicast-quantileBaseline.csv"
+            ]
+        }
+    ]
+}
