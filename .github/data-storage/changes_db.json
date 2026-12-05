@@ -14,5 +14,13 @@
                 "model-output/pedro-Chronos2/2026-12-09-pedro-Chronos2.csv"
             ]
         }
+    ],
+    "IceLab": [
+        {
+            "model": "EDM",
+            "changes": [
+                "model-output/IceLab-EDM/2026-12-09-IceLab-EDM.csv"
+            ]
+        }
     ]
 }
