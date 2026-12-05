@@ -22,5 +22,13 @@
                 "model-output/IceLab-EDM/2026-12-09-IceLab-EDM.csv"
             ]
         }
+    ],
+    "CI": [
+        {
+            "model": "ci_proto",
+            "changes": [
+                "model-output/CI-ci_proto/2026-12-09-CI-ci_proto.csv"
+            ]
+        }
     ]
 }
