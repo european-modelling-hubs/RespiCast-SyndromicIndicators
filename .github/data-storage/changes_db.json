@@ -30,5 +30,13 @@
                 "model-output/CI-ci_proto/2026-12-09-CI-ci_proto.csv"
             ]
         }
+    ],
+    "ISI": [
+        {
+            "model": "Respiro",
+            "changes": [
+                "model-output/ISI-Respiro/2026-12-09-ISI-Respiro.csv"
+            ]
+        }
     ]
 }
