@@ -1,5 +1,8 @@
 {
     "changes": [
-        "model-metadata/pedro-Chronos2.yml"
+        "model-metadata/pedro-Chronos2.yml",
+        "model-metadata/EvaBAV-EP.yml",
+        "model-metadata/EvaBAV-XT.yml",
+        "model-metadata/EvaBAV-Mix.yml"
     ]
 }
