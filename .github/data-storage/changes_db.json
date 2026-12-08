@@ -87,6 +87,12 @@
             "changes": [
                 "model-output/EvaBAV-Mix/2026-12-09-EvaBAV-Mix.csv"
             ]
+        },
+        {
+            "model": "XT",
+            "changes": [
+                "model-output/EvaBAV-XT/2026-12-09-EvaBAV-XT.csv"
+            ]
         }
     ]
 }
