@@ -37,6 +37,12 @@
             "changes": [
                 "model-output/ISI-Respiro/2026-12-09-ISI-Respiro.csv"
             ]
+        },
+        {
+            "model": "TriFM",
+            "changes": [
+                "model-output/ISI-TriFM/2026-12-09-ISI-TriFM.csv"
+            ]
         }
     ],
     "ItaLuxColab": [
