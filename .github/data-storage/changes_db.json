@@ -142,5 +142,13 @@
                 "model-output/RIVM-KFdlm/2026-12-09-RIVM-KFdlm.csv"
             ]
         }
+    ],
+    "UMass": [
+        {
+            "model": "axial_r2",
+            "changes": [
+                "model-output/UMass-axial_r2/2026-12-09-UMass-axial_r2.csv"
+            ]
+        }
     ]
 }
