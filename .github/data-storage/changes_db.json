@@ -49,6 +49,18 @@
             "changes": [
                 "model-output/ISI-GLEAM/2026-12-09-ISI-GLEAM.csv"
             ]
+        },
+        {
+            "model": "LightGBM",
+            "changes": [
+                "model-output/ISI-LightGBM/2026-12-09-ISI-LightGBM.csv"
+            ]
+        },
+        {
+            "model": "RespiVAR",
+            "changes": [
+                "model-output/ISI-RespiVAR/2026-12-09-ISI-RespiVAR.csv"
+            ]
         }
     ],
     "ItaLuxColab": [
