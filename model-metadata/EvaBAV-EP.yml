@@ -1,0 +1,13 @@
+team_name: Eva BAV
+team_abbr: EvaBAV
+model_name: Eva BAV EP
+model_abbr: EP
+model_contributors:
+- name: Aleksandr Beliaev
+  affiliation: Independent researcher (Eva BAV project)
+  email: nikimarooo@gmail.com
+license: CC-BY-4.0
+methods: 'In-house model: gradient boosting on recent-growth and seasonality features, shared across locations, producing quantile forecasts directly.'
+methods_long: An in-house gradient-boosted model of short-term growth, trained jointly on all locations using features of recent growth and seasonality, predicts the quantiles of future ILI and ARI rates directly. Quantiles are sorted to be non-decreasing. Only the hub's target data (ILI and ARI rates) are used. Spatial correlation is not modelled explicitly; information is shared across locations through the jointly trained model. Uncertainty is represented by the predicted quantiles; no explicit backfill adjustment is applied.
+team_model_designation: other
+data_inputs: ECDC ERVISS (hub target data only)
