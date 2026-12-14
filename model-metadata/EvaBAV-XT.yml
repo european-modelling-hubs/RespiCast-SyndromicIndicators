@@ -1,0 +1,13 @@
+team_name: Eva BAV
+team_abbr: EvaBAV
+model_name: Eva BAV XT
+model_abbr: XT
+model_contributors:
+- name: Aleksandr Beliaev
+  affiliation: Independent researcher (Eva BAV project)
+  email: nikimarooo@gmail.com
+license: CC-BY-4.0
+methods: 'Pretrained open-source neural time-series model applied zero-shot to each country''s ILI and ARI series.'
+methods_long: A pretrained open-source neural time-series forecasting model (Apache-2.0 licence) is applied zero-shot to each country's weekly ILI and ARI series from the latest target-data snapshot, without additional training or covariates. The model's nine quantiles (0.1 to 0.9) are interpolated to the hub quantile levels on the normal scale; the outer tails (0.01-0.05 and 0.95-0.99) are extended assuming normal tails. Quantiles are sorted to be non-decreasing and clipped at zero. Only the hub's target data are used.
+team_model_designation: primary
+data_inputs: ECDC ERVISS (hub target data only)
