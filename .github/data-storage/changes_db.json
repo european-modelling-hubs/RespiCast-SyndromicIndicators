@@ -78,5 +78,13 @@
                 "model-output/ECDC-soca_simplex/2026-12-16-ECDC-soca_simplex.csv"
             ]
         }
+    ],
+    "ISI": [
+        {
+            "model": "Respiro",
+            "changes": [
+                "model-output/ISI-Respiro/2026-12-16-ISI-Respiro.csv"
+            ]
+        }
     ]
 }
