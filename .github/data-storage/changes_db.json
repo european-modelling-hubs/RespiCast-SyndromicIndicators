@@ -98,5 +98,19 @@
                 "model-output/ISI-TriFM/2026-12-16-ISI-TriFM.csv"
             ]
         }
+    ],
+    "EvaBAV": [
+        {
+            "model": "Mix",
+            "changes": [
+                "model-output/EvaBAV-Mix/2026-12-16-EvaBAV-Mix.csv"
+            ]
+        },
+        {
+            "model": "XT",
+            "changes": [
+                "model-output/EvaBAV-XT/2026-12-16-EvaBAV-XT.csv"
+            ]
+        }
     ]
 }
