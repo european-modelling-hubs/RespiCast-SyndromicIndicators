@@ -1,5 +1,6 @@
 {
     "changes": [
+        "model-metadata/ECDC-soca_simplex.yml",
         "model-metadata/pedro-Chronos2.yml"
     ]
 }
