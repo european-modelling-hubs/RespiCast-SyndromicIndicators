@@ -85,6 +85,12 @@
             "changes": [
                 "model-output/ISI-Respiro/2026-12-16-ISI-Respiro.csv"
             ]
+        },
+        {
+            "model": "GLEAM",
+            "changes": [
+                "model-output/ISI-GLEAM/2026-12-16-ISI-GLEAM.csv"
+            ]
         }
     ]
 }
