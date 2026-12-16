@@ -148,5 +148,13 @@
                 "model-output/pedro-Chronos2/2026-12-16-pedro-Chronos2.csv"
             ]
         }
+    ],
+    "UMass": [
+        {
+            "model": "axial_r2",
+            "changes": [
+                "model-output/UMass-axial_r2/2026-12-16-UMass-axial_r2.csv"
+            ]
+        }
     ]
 }
