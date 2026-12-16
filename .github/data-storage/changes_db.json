@@ -128,5 +128,13 @@
                 "model-output/safinea-PRFM/2026-12-16-safinea-PRFM.csv"
             ]
         }
+    ],
+    "pedro": [
+        {
+            "model": "Chronos2",
+            "changes": [
+                "model-output/pedro-Chronos2/2026-12-16-pedro-Chronos2.csv"
+            ]
+        }
     ]
 }
