@@ -97,6 +97,18 @@
             "changes": [
                 "model-output/ISI-TriFM/2026-12-16-ISI-TriFM.csv"
             ]
+        },
+        {
+            "model": "LightGBM",
+            "changes": [
+                "model-output/ISI-LightGBM/2026-12-16-ISI-LightGBM.csv"
+            ]
+        },
+        {
+            "model": "RespiVAR",
+            "changes": [
+                "model-output/ISI-RespiVAR/2026-12-16-ISI-RespiVAR.csv"
+            ]
         }
     ],
     "EvaBAV": [
