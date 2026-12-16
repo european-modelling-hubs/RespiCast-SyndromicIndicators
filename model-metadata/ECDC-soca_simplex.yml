@@ -5,7 +5,7 @@ model_abbr: soca_simplex
 model_contributors:
   - name: ECDC Mathematical Modelling Team
     affiliation: European Centre for Disease Prevention and Control
-    email: modelling@ecdc.europa.eu
+    email: European.Modelling.Hub@ecdc.europa.eu
 website_url: https://www.ecdc.europa.eu/en
 team_model_designation: secondary
 methods: "Using historical data patterns with highest similarity to current data to foreast the future values"
