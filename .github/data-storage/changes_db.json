@@ -120,5 +120,13 @@
                 "model-output/RIVM-KFdlm/2026-12-16-RIVM-KFdlm.csv"
             ]
         }
+    ],
+    "safinea": [
+        {
+            "model": "PRFM",
+            "changes": [
+                "model-output/safinea-PRFM/2026-12-16-safinea-PRFM.csv"
+            ]
+        }
     ]
 }
