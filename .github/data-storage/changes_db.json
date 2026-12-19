@@ -3,7 +3,15 @@
         {
             "model": "triad",
             "changes": [
-                "model-output/fluxengine-triad/2026-12-16-fluxengine-triad.csv"
+                "model-output/fluxengine-triad/2026-12-23-fluxengine-triad.csv"
+            ]
+        }
+    ],
+    "pedro": [
+        {
+            "model": "Chronos2",
+            "changes": [
+                "model-output/pedro-Chronos2/2026-12-23-pedro-Chronos2.csv"
             ]
         }
     ]
