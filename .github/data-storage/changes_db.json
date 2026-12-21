@@ -64,5 +64,13 @@
                 "model-output/QMUL-SEIR_agumented/2026-12-23-QMUL-SEIR_agumented.csv"
             ]
         }
+    ],
+    "ISI": [
+        {
+            "model": "Respiro",
+            "changes": [
+                "model-output/ISI-Respiro/2026-12-23-ISI-Respiro.csv"
+            ]
+        }
     ]
 }
