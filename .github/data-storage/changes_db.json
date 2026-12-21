@@ -3,7 +3,15 @@
         {
             "model": "triad",
             "changes": [
-                "model-output/fluxengine-triad/2026-12-16-fluxengine-triad.csv"
+                "model-output/fluxengine-triad/2026-12-23-fluxengine-triad.csv"
+            ]
+        }
+    ],
+    "pedro": [
+        {
+            "model": "Chronos2",
+            "changes": [
+                "model-output/pedro-Chronos2/2026-12-23-pedro-Chronos2.csv"
             ]
         }
     ],
@@ -11,7 +19,7 @@
         {
             "model": "EDM",
             "changes": [
-                "model-output/IceLab-EDM/2026-12-16-IceLab-EDM.csv"
+                "model-output/IceLab-EDM/2026-12-23-IceLab-EDM.csv"
             ]
         }
     ],
@@ -19,7 +27,7 @@
         {
             "model": "ci_proto",
             "changes": [
-                "model-output/CI-ci_proto/2026-12-16-CI-ci_proto.csv"
+                "model-output/CI-ci_proto/2026-12-23-CI-ci_proto.csv"
             ]
         }
     ],
@@ -27,21 +35,13 @@
         {
             "model": "EpiEKF",
             "changes": [
-                "model-output/ItaLuxColab-EpiEKF/2026-12-16-ItaLuxColab-EpiEKF.csv"
+                "model-output/ItaLuxColab-EpiEKF/2026-12-23-ItaLuxColab-EpiEKF.csv"
             ]
         },
         {
             "model": "EpiNetEKF",
             "changes": [
-                "model-output/ItaLuxColab-EpiNetEKF/2026-12-16-ItaLuxColab-EpiNetEKF.csv"
-            ]
-        }
-    ],
-    "DHauser": [
-        {
-            "model": "FluChronos",
-            "changes": [
-                "model-output/DHauser-FluChronos/2026-12-16-DHauser-FluChronos.csv"
+                "model-output/ItaLuxColab-EpiNetEKF/2026-12-23-ItaLuxColab-EpiNetEKF.csv"
             ]
         }
     ]
