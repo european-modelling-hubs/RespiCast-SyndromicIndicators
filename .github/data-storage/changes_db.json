@@ -86,5 +86,13 @@
                 "model-output/ECDC-soca_simplex/2026-12-23-ECDC-soca_simplex.csv"
             ]
         }
+    ],
+    "DHauser": [
+        {
+            "model": "FluChronos",
+            "changes": [
+                "model-output/DHauser-FluChronos/2026-12-23-DHauser-FluChronos.csv"
+            ]
+        }
     ]
 }
