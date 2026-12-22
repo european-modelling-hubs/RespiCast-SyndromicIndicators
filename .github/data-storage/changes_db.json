@@ -94,5 +94,13 @@
                 "model-output/DHauser-FluChronos/2026-12-23-DHauser-FluChronos.csv"
             ]
         }
+    ],
+    "safinea": [
+        {
+            "model": "PRFM",
+            "changes": [
+                "model-output/safinea-PRFM/2026-12-23-safinea-PRFM.csv"
+            ]
+        }
     ]
 }
