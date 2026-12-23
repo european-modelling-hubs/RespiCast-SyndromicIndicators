@@ -89,6 +89,12 @@
             "changes": [
                 "model-output/ISI-RespiVAR/2026-12-23-ISI-RespiVAR.csv"
             ]
+        },
+        {
+            "model": "GLEAM",
+            "changes": [
+                "model-output/ISI-GLEAM/2026-12-23-ISI-GLEAM.csv"
+            ]
         }
     ],
     "ECDC": [
