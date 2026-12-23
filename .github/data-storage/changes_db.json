@@ -102,5 +102,19 @@
                 "model-output/safinea-PRFM/2026-12-23-safinea-PRFM.csv"
             ]
         }
+    ],
+    "EvaBAV": [
+        {
+            "model": "Mix",
+            "changes": [
+                "model-output/EvaBAV-Mix/2026-12-23-EvaBAV-Mix.csv"
+            ]
+        },
+        {
+            "model": "XT",
+            "changes": [
+                "model-output/EvaBAV-XT/2026-12-23-EvaBAV-XT.csv"
+            ]
+        }
     ]
 }
