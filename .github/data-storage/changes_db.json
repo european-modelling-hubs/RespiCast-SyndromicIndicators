@@ -116,5 +116,13 @@
                 "model-output/EvaBAV-XT/2026-12-23-EvaBAV-XT.csv"
             ]
         }
+    ],
+    "RIVM": [
+        {
+            "model": "KFdlm",
+            "changes": [
+                "model-output/RIVM-KFdlm/2026-12-23-RIVM-KFdlm.csv"
+            ]
+        }
     ]
 }
