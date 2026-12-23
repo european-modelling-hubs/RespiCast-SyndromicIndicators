@@ -3,7 +3,15 @@
         {
             "model": "triad",
             "changes": [
-                "model-output/fluxengine-triad/2026-12-16-fluxengine-triad.csv"
+                "model-output/fluxengine-triad/2026-12-23-fluxengine-triad.csv"
+            ]
+        }
+    ],
+    "pedro": [
+        {
+            "model": "Chronos2",
+            "changes": [
+                "model-output/pedro-Chronos2/2026-12-23-pedro-Chronos2.csv"
             ]
         }
     ],
@@ -11,7 +19,7 @@
         {
             "model": "EDM",
             "changes": [
-                "model-output/IceLab-EDM/2026-12-16-IceLab-EDM.csv"
+                "model-output/IceLab-EDM/2026-12-23-IceLab-EDM.csv"
             ]
         }
     ],
@@ -19,7 +27,7 @@
         {
             "model": "ci_proto",
             "changes": [
-                "model-output/CI-ci_proto/2026-12-16-CI-ci_proto.csv"
+                "model-output/CI-ci_proto/2026-12-23-CI-ci_proto.csv"
             ]
         }
     ],
@@ -27,21 +35,13 @@
         {
             "model": "EpiEKF",
             "changes": [
-                "model-output/ItaLuxColab-EpiEKF/2026-12-16-ItaLuxColab-EpiEKF.csv"
+                "model-output/ItaLuxColab-EpiEKF/2026-12-23-ItaLuxColab-EpiEKF.csv"
             ]
         },
         {
             "model": "EpiNetEKF",
             "changes": [
-                "model-output/ItaLuxColab-EpiNetEKF/2026-12-16-ItaLuxColab-EpiNetEKF.csv"
-            ]
-        }
-    ],
-    "DHauser": [
-        {
-            "model": "FluChronos",
-            "changes": [
-                "model-output/DHauser-FluChronos/2026-12-16-DHauser-FluChronos.csv"
+                "model-output/ItaLuxColab-EpiNetEKF/2026-12-23-ItaLuxColab-EpiNetEKF.csv"
             ]
         }
     ],
@@ -49,33 +49,19 @@
         {
             "model": "ARIMA",
             "changes": [
-                "model-output/QMUL-ARIMA/2026-12-16-QMUL-ARIMA.csv"
+                "model-output/QMUL-ARIMA/2026-12-23-QMUL-ARIMA.csv"
             ]
         },
         {
             "model": "SEIR",
             "changes": [
-                "model-output/QMUL-SEIR/2026-12-16-QMUL-SEIR.csv"
+                "model-output/QMUL-SEIR/2026-12-23-QMUL-SEIR.csv"
             ]
         },
         {
             "model": "SEIR_agumented",
             "changes": [
-                "model-output/QMUL-SEIR_agumented/2026-12-16-QMUL-SEIR_agumented.csv"
-            ]
-        }
-    ],
-    "ECDC": [
-        {
-            "model": "SARIMA",
-            "changes": [
-                "model-output/ECDC-SARIMA/2026-12-16-ECDC-SARIMA.csv"
-            ]
-        },
-        {
-            "model": "soca_simplex",
-            "changes": [
-                "model-output/ECDC-soca_simplex/2026-12-16-ECDC-soca_simplex.csv"
+                "model-output/QMUL-SEIR_agumented/2026-12-23-QMUL-SEIR_agumented.csv"
             ]
         }
     ],
@@ -83,19 +69,37 @@
         {
             "model": "Respiro",
             "changes": [
-                "model-output/ISI-Respiro/2026-12-16-ISI-Respiro.csv"
+                "model-output/ISI-Respiro/2026-12-23-ISI-Respiro.csv"
+            ]
+        }
+    ],
+    "ECDC": [
+        {
+            "model": "SARIMA",
+            "changes": [
+                "model-output/ECDC-SARIMA/2026-12-23-ECDC-SARIMA.csv"
             ]
         },
         {
-            "model": "GLEAM",
+            "model": "soca_simplex",
             "changes": [
-                "model-output/ISI-GLEAM/2026-12-16-ISI-GLEAM.csv"
+                "model-output/ECDC-soca_simplex/2026-12-23-ECDC-soca_simplex.csv"
             ]
-        },
+        }
+    ],
+    "DHauser": [
         {
-            "model": "TriFM",
+            "model": "FluChronos",
             "changes": [
-                "model-output/ISI-TriFM/2026-12-16-ISI-TriFM.csv"
+                "model-output/DHauser-FluChronos/2026-12-23-DHauser-FluChronos.csv"
+            ]
+        }
+    ],
+    "safinea": [
+        {
+            "model": "PRFM",
+            "changes": [
+                "model-output/safinea-PRFM/2026-12-23-safinea-PRFM.csv"
             ]
         }
     ],
@@ -103,13 +107,13 @@
         {
             "model": "Mix",
             "changes": [
-                "model-output/EvaBAV-Mix/2026-12-16-EvaBAV-Mix.csv"
+                "model-output/EvaBAV-Mix/2026-12-23-EvaBAV-Mix.csv"
             ]
         },
         {
             "model": "XT",
             "changes": [
-                "model-output/EvaBAV-XT/2026-12-16-EvaBAV-XT.csv"
+                "model-output/EvaBAV-XT/2026-12-23-EvaBAV-XT.csv"
             ]
         }
     ]
