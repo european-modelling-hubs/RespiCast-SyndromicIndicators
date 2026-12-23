@@ -77,6 +77,18 @@
             "changes": [
                 "model-output/ISI-TriFM/2026-12-23-ISI-TriFM.csv"
             ]
+        },
+        {
+            "model": "LightGBM",
+            "changes": [
+                "model-output/ISI-LightGBM/2026-12-23-ISI-LightGBM.csv"
+            ]
+        },
+        {
+            "model": "RespiVAR",
+            "changes": [
+                "model-output/ISI-RespiVAR/2026-12-23-ISI-RespiVAR.csv"
+            ]
         }
     ],
     "ECDC": [
