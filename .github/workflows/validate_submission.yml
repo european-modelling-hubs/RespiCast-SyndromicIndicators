@@ -92,7 +92,10 @@ jobs:
           
       - uses: r-lib/actions/setup-r-dependencies@v2
         with:
-          packages: hubverse-org/hubValidations, any::sessioninfo
+          packages: |
+            url::https://cran.r-project.org/src/contrib/Archive/zoltr/zoltr_1.0.2.tar.gz,
+            hubverse-org/hubValidations, 
+            any::sessioninfo
       
       - name: Run validations
         env:
