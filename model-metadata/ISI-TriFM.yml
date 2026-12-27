@@ -1,0 +1,18 @@
+team_name: ISI Foundation
+model_name: TriFM
+team_abbr: ISI
+model_abbr: TriFM
+model_contributors:
+  - name: Ana Parovic
+    affiliation: ISI Foundation
+    email: anaparovic@gmail.com
+  - name: Stefania Fiandrino
+    affiliation: ISI Foundation
+    email: stefania.fiandrino@isi.it
+  - name: Nicolò Gozzi
+    affiliation: ISI Foundation
+    email: nicolo.gozzi@isi.it
+team_model_designation: primary
+methods: An ensemble of three pre-trained time series foundation models (Chronos-2, TimesFM 2.5, TabPFN-TS) used zero-shot. The forecast is the median of the three models at each quantile level.
+data_inputs: ECDC ERVISS, FluID WHO
+license: CC-BY-4.0

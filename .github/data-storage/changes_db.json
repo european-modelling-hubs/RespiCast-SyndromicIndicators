@@ -1,27 +1,9 @@
 {
-    "MRC_GIDA": [
+    "IceLab": [
         {
-            "model": "NBEATS",
+            "model": "EDM",
             "changes": [
-                "model-output/MRC_GIDA-NBEATS/2026-05-27-MRC_GIDA-NBEATS.csv"
-            ]
-        },
-        {
-            "model": "NHiTS",
-            "changes": [
-                "model-output/MRC_GIDA-NHiTS/2026-05-27-MRC_GIDA-NHiTS.csv"
-            ]
-        },
-        {
-            "model": "Prophet",
-            "changes": [
-                "model-output/MRC_GIDA-Prophet/2026-05-27-MRC_GIDA-Prophet.csv"
-            ]
-        },
-        {
-            "model": "TiDE",
-            "changes": [
-                "model-output/MRC_GIDA-TiDE/2026-05-27-MRC_GIDA-TiDE.csv"
+                "model-output/IceLab-EDM/2026-12-30-IceLab-EDM.csv"
             ]
         }
     ]

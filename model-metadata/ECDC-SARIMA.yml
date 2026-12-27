@@ -5,7 +5,7 @@ model_abbr: SARIMA
 model_contributors:
   - name: ECDC Mathematical Modelling Team 
     affiliation: European Centre for Disease Prevention and Control
-    email: modelling@ecdc.europa.eu
+    email: European.Modelling.Hub@ecdc.europa.eu
 team_model_designation: primary
 data_inputs: ECDC ERVISS
 methods: A simple ARIMA model with seasonality
