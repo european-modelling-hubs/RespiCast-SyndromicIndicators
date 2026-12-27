@@ -6,5 +6,13 @@
                 "model-output/IceLab-EDM/2026-12-30-IceLab-EDM.csv"
             ]
         }
+    ],
+    "ISI": [
+        {
+            "model": "TriFM",
+            "changes": [
+                "model-output/ISI-TriFM/2026-12-30-ISI-TriFM.csv"
+            ]
+        }
     ]
 }
