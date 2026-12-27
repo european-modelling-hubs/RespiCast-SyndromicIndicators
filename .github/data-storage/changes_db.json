@@ -14,5 +14,13 @@
                 "model-output/ISI-TriFM/2026-12-30-ISI-TriFM.csv"
             ]
         }
+    ],
+    "AbelAI": [
+        {
+            "model": "Simons297M",
+            "changes": [
+                "model-output/AbelAI-Simons297M/2026-12-30-AbelAI-Simons297M.csv"
+            ]
+        }
     ]
 }
