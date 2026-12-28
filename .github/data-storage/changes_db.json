@@ -1,17 +1,25 @@
 {
-    "fluxengine": [
+    "IceLab": [
         {
-            "model": "triad",
+            "model": "EDM",
             "changes": [
-                "model-output/fluxengine-triad/2026-12-23-fluxengine-triad.csv"
+                "model-output/IceLab-EDM/2026-12-30-IceLab-EDM.csv"
             ]
         }
     ],
-    "pedro": [
+    "ISI": [
         {
-            "model": "Chronos2",
+            "model": "TriFM",
             "changes": [
-                "model-output/pedro-Chronos2/2026-12-23-pedro-Chronos2.csv"
+                "model-output/ISI-TriFM/2026-12-30-ISI-TriFM.csv"
+            ]
+        }
+    ],
+    "AbelAI": [
+        {
+            "model": "Simons297M",
+            "changes": [
+                "model-output/AbelAI-Simons297M/2026-12-30-AbelAI-Simons297M.csv"
             ]
         }
     ]
