@@ -1,0 +1,13 @@
+team_name: David Kawrykow
+model_name: Blend
+team_abbr: kawrydav
+model_abbr: blend
+model_contributors:
+  - name: David Kawrykow
+    affiliation: Independent
+    email: kawrydav@gmail.com
+team_model_designation: primary
+methods: Equal blend of a small neural network, boosted trees and a regression, all trained on all countries' ILI and ARI together on a common scale.
+data_inputs: ILI and ARI incidence from ECDC ERVISS and WHO FluID, as provided in this hub's target-data (including older snapshots back to 2014).
+methods_long: "Each country's numbers are put on a common scale (100 = its own 95th percentile so far). Three models predict the growth from the latest week, as quantiles - a small neural network (average of 8 random starts, trained on all countries, then tuned to each country), gradient boosted trees, and a ridge regression with weights shared between countries and adjusted to each. The three are averaged with equal weights. Falls in reported visits when practices close at Christmas and New Year are learned per country from earlier years, taken out before modelling and put back into the forecast. March 2020 to June 2021 is left out of training. No pretrained models."
+license: CC-BY-4.0
