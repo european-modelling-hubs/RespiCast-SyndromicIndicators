@@ -66,5 +66,13 @@
                 "model-output/EvaBAV-XT/2026-12-30-EvaBAV-XT.csv"
             ]
         }
+    ],
+    "kawrydav": [
+        {
+            "model": "blend",
+            "changes": [
+                "model-output/kawrydav-blend/2026-12-30-kawrydav-blend.csv"
+            ]
+        }
     ]
 }
