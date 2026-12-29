@@ -52,5 +52,19 @@
                 "model-output/DHauser-FluChronos/2026-12-30-DHauser-FluChronos.csv"
             ]
         }
+    ],
+    "EvaBAV": [
+        {
+            "model": "Mix",
+            "changes": [
+                "model-output/EvaBAV-Mix/2026-12-30-EvaBAV-Mix.csv"
+            ]
+        },
+        {
+            "model": "XT",
+            "changes": [
+                "model-output/EvaBAV-XT/2026-12-30-EvaBAV-XT.csv"
+            ]
+        }
     ]
 }
