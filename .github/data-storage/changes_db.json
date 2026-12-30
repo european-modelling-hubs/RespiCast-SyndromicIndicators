@@ -74,5 +74,13 @@
                 "model-output/kawrydav-blend/2026-12-30-kawrydav-blend.csv"
             ]
         }
+    ],
+    "NDP": [
+        {
+            "model": "v1",
+            "changes": [
+                "model-output/NDP-v1/2026-12-30-NDP-v1.csv"
+            ]
+        }
     ]
 }
