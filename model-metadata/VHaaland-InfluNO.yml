@@ -1,0 +1,12 @@
+team_name: VHaaland
+model_name: Influensavarselet
+team_abbr: VHaaland
+model_abbr: InfluNO
+model_contributors:
+  - name: Vegard Haaland
+    affiliation: Independent
+    email: gogdds778@gmail.com
+team_model_designation: primary
+methods: Average of two models, (1) the median of LightGBM, Chronos-2 and a damped trend, (2) ridge and LightGBM with ARI and Wikipedia page views. Norway only, adjusted for late reports and holidays.
+license: CC-BY-4.0
+data_inputs: ECDC ERVISS ILI and ARI incidence from this repository's target-data snapshots, and Wikipedia page views
