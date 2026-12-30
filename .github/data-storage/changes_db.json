@@ -13,6 +13,12 @@
             "changes": [
                 "model-output/ISI-TriFM/2026-12-30-ISI-TriFM.csv"
             ]
+        },
+        {
+            "model": "Respiro",
+            "changes": [
+                "model-output/ISI-Respiro/2026-12-30-ISI-Respiro.csv"
+            ]
         }
     ],
     "AbelAI": [
