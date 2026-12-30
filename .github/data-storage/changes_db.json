@@ -104,5 +104,13 @@
                 "model-output/UMass-axial_r2/2026-12-30-UMass-axial_r2.csv"
             ]
         }
+    ],
+    "VHaaland": [
+        {
+            "model": "InfluNO",
+            "changes": [
+                "model-output/VHaaland-InfluNO/2026-12-30-VHaaland-InfluNO.csv"
+            ]
+        }
     ]
 }
