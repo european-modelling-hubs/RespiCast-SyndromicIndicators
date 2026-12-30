@@ -88,5 +88,13 @@
                 "model-output/NDP-v1/2026-12-30-NDP-v1.csv"
             ]
         }
+    ],
+    "pedro": [
+        {
+            "model": "Chronos2",
+            "changes": [
+                "model-output/pedro-Chronos2/2026-12-30-pedro-Chronos2.csv"
+            ]
+        }
     ]
 }
